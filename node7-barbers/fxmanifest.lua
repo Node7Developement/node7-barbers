@@ -5,8 +5,8 @@ rdr3_warning 'I acknowledge that this is a prerelease build of RedM, and I am aw
 
 name 'node7-barbers'
 author 'NODE7 Development Studios'
-description 'Node7 RedM native barber with hair, beard, facial customization, chair previews, cash/bank checkout, and verified persistence.'
-version '1.6.0'
+description 'Standalone Node7 RedM hair barber with persistent haircuts and cash/bank checkout.'
+version '3.0.0'
 
 lua54 'yes'
 
@@ -14,17 +14,15 @@ ui_page 'html/index.html'
 
 shared_scripts {
     'config.lua',
-    'shared/hairs.lua',
-    'shared/features.lua'
+    'shared/hairs.lua'
 }
 
 client_scripts {
-    'shared/overlays.lua',
-    'client/cosmetics.lua',
     'client/main.lua'
 }
 
 server_scripts {
+    '@oxmysql/lib/MySQL.lua',
     'server/main.lua'
 }
 
@@ -37,6 +35,5 @@ files {
 
 dependencies {
     'oxmysql',
-    'node7-core',
-    'node7-appearance'
+    'node7-core'
 }
