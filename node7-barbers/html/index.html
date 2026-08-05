@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NODE7 Barbers</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="barber-app" aria-hidden="true">
+        <section class="barber-panel" aria-label="Barber shop menu">
+            <header class="panel-header">
+                <div>
+                    <p class="brand">NODE7</p>
+                    <h1>Barber Shop</h1>
+                    <p id="shop-name" class="shop-name">Barber</p>
+                </div>
+                <div class="header-price">
+                    <span>Service</span>
+                    <strong id="header-price">$0</strong>
+                </div>
+            </header>
+
+            <div class="divider"></div>
+
+            <div class="workspace">
+                <nav id="category-rail" class="category-rail" aria-label="Barber categories"></nav>
+
+                <section class="editor-area">
+                    <header class="section-header">
+                        <div>
+                            <h2 id="section-title">Hair</h2>
+                            <p id="section-description">Choose a category.</p>
+                        </div>
+                        <span id="section-count" class="section-count"></span>
+                    </header>
+
+                    <div id="controls-scroll" class="controls-scroll">
+                        <div id="controls" class="control-list"></div>
+                    </div>
+
+                    <p id="preview-feedback" class="preview-feedback" aria-live="polite"></p>
+                </section>
+            </div>
+
+            <div class="divider"></div>
+
+            <footer class="panel-footer">
+                <button id="cancel-button" class="secondary-button" type="button">Cancel &amp; Leave Chair</button>
+                <button id="checkout-button" class="primary-button" type="button">Review &amp; Pay</button>
+            </footer>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
